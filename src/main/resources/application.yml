@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: bookworm-store
+  datasource:
+    url: jdbc:h2:mem:bookworm;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+
+server:
+  port: 8080
+
+bookworm:
+  tax-rate: 0.12
+  delivery-charge: 40
+  free-delivery-threshold: 299
+  delivery-days: 5
